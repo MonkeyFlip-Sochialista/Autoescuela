@@ -1,0 +1,11 @@
+# Robots.txt for Autoescuela D@vid Moreno
+# https://autoescueladavidmoreno.es
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://autoescueladavidmoreno.es/sitemap.xml
+
+# Crawl-delay (optional, be respectful to crawlers)
+Crawl-delay: 1

@@ -1,0 +1,8 @@
+# Cloudflare Pages Redirects
+# https://developers.cloudflare.com/pages/platform/redirects
+
+# Redirect www to non-www (optional, configure in Cloudflare dashboard)
+# https://www.autoescueladavidmoreno.es/* https://autoescueladavidmoreno.es/:splat 301
+
+# Redirect common typos or old URLs (add as needed)
+# /inicio / 301
