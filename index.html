@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Autoescuela D@vid Moreno en Riba-roja de Túria, Valencia. Carnet de coche B, clases teóricas y prácticas. ¡Aprende a conducir con los mejores profesionales!">
+    <meta name="keywords" content="autoescuela, carnet de conducir, Riba-roja, Valencia, clases de conducir, permiso B">
+    <title>Autoescuela D@vid Moreno | Riba-roja de Túria</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                <span class="logo-text">D<span class="at">@</span>vid Moreno</span>
+                <span class="logo-sub">AUTOESCUELA</span>
+            </a>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active">Inicio</a></li>
+                    <li class="nav__item"><a href="#servicios" class="nav__link">Servicios</a></li>
+                    <li class="nav__item"><a href="#calendario" class="nav__link">Horarios</a></li>
+                    <li class="nav__item"><a href="#galeria" class="nav__link">Vehículos</a></li>
+                    <li class="nav__item"><a href="#testimonios" class="nav__link">Opiniones</a></li>
+                    <li class="nav__item"><a href="#contacto" class="nav__link">Contacto</a></li>
+                </ul>
+                <button class="nav__close" id="nav-close">
+                    <span>&times;</span>
+                </button>
+            </div>
+            <button class="nav__toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero__overlay"></div>
+        <div class="hero__content container">
+            <div class="hero__badge">🚗 Tu futuro al volante comienza aquí</div>
+            <h1 class="hero__title">
+                Aprende a conducir con
+                <span class="highlight">D<span class="at">@</span>vid Moreno</span>
+            </h1>
+            <p class="hero__description">
+                La autoescuela de confianza en Riba-roja de Túria.
+                Clases personalizadas, vehículos modernos y los mejores instructores.
+            </p>
+            <div class="hero__buttons">
+                <a href="#contacto" class="btn btn--primary">
+                    <span>¡Empieza ahora!</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#servicios" class="btn btn--secondary">Ver servicios</a>
+            </div>
+            <div class="hero__stats">
+                <div class="stat">
+                    <span class="stat__number">500+</span>
+                    <span class="stat__label">Alumnos aprobados</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__number">15+</span>
+                    <span class="stat__label">Años de experiencia</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__number">95%</span>
+                    <span class="stat__label">Tasa de aprobados</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero__scroll">
+            <span>Desliza hacia abajo</span>
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- Acceso Tráfico Banner -->
+    <section class="traffic-banner">
+        <div class="container">
+            <div class="traffic-banner__content">
+                <div class="traffic-banner__icon">🎯</div>
+                <div class="traffic-banner__text">
+                    <h3>Acceso a Tráfico</h3>
+                    <p>Consulta tu examen de conducir en la sede electrónica de la DGT</p>
+                </div>
+                <a href="https://sedeclave.dgt.gob.es/WEB_NOTP_CONSULTA/consultaNota.faces" target="_blank"
+                    rel="noopener noreferrer" class="btn btn--light">
+                    Acceder a DGT
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section class="servicios section" id="servicios">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">Nuestros servicios</span>
+                <h2 class="section__title">Todo lo que necesitas para <span class="highlight">aprobar</span></h2>
+                <p class="section__description">Formación completa y personalizada para obtener tu carnet de conducir
+                </p>
+            </div>
+            <div class="servicios__grid">
+                <article class="servicio-card">
+                    <div class="servicio-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <rect x="1" y="3" width="15" height="13" rx="2" ry="2" />
+                            <path d="M16 8h4l3 3v5a1 1 0 0 1-1 1h-1M16 19h-6m-5 0H4a1 1 0 0 1-1-1v-1" />
+                            <circle cx="5.5" cy="18.5" r="2.5" />
+                            <circle cx="18.5" cy="18.5" r="2.5" />
+                        </svg>
+                    </div>
+                    <h3 class="servicio-card__title">Carnet de Coche (B)</h3>
+                    <p class="servicio-card__description">
+                        Obtén tu permiso de conducción con clases adaptadas a tu ritmo.
+                        Aprende con instructores expertos y vehículos de última generación.
+                    </p>
+                    <ul class="servicio-card__features">
+                        <li>✓ Clases prácticas flexibles</li>
+                        <li>✓ Material teórico incluido</li>
+                        <li>✓ Simulacros de examen</li>
+                        <li>✓ Seguimiento personalizado</li>
+                    </ul>
+                    <a href="#contacto" class="servicio-card__link">
+                        Más información
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </article>
+
+                <article class="servicio-card servicio-card--featured">
+                    <div class="servicio-card__badge">Popular</div>
+                    <div class="servicio-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                            <path d="M8 7h8M8 11h8M8 15h4" />
+                        </svg>
+                    </div>
+                    <h3 class="servicio-card__title">Clases Teóricas</h3>
+                    <p class="servicio-card__description">
+                        Prepárate para el examen teórico con clases presenciales y acceso
+                        a nuestra plataforma online con tests actualizados.
+                    </p>
+                    <ul class="servicio-card__features">
+                        <li>✓ Clases presenciales</li>
+                        <li>✓ Tests online ilimitados</li>
+                        <li>✓ App móvil incluida</li>
+                        <li>✓ Profesores especializados</li>
+                    </ul>
+                    <a href="#contacto" class="servicio-card__link">
+                        Más información
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </article>
+
+                <article class="servicio-card">
+                    <div class="servicio-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M12 6v6l4 2" />
+                        </svg>
+                    </div>
+                    <h3 class="servicio-card__title">Clases Prácticas</h3>
+                    <p class="servicio-card__description">
+                        Clases prácticas con horarios flexibles adaptados a tu disponibilidad.
+                        Aprende técnicas de conducción segura y eficiente.
+                    </p>
+                    <ul class="servicio-card__features">
+                        <li>✓ Horarios flexibles</li>
+                        <li>✓ Recogida a domicilio</li>
+                        <li>✓ Práctica por zonas de examen</li>
+                        <li>✓ Informe de progreso</li>
+                    </ul>
+                    <a href="#contacto" class="servicio-card__link">
+                        Más información
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendario Section -->
+    <section class="calendario section" id="calendario">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">Horarios</span>
+                <h2 class="section__title">Calendario de <span class="highlight">atención</span></h2>
+                <p class="section__description">Consulta nuestros horarios y los días festivos de Valencia</p>
+            </div>
+            <div class="calendario__wrapper">
+                <div class="calendario__info">
+                    <div class="horario-card">
+                        <div class="horario-card__icon">🌅</div>
+                        <h4>Horario de Mañana</h4>
+                        <p class="horario-time">8:00 - 14:00</p>
+                        <span class="horario-days">Lunes a Viernes</span>
+                    </div>
+                    <div class="horario-card">
+                        <div class="horario-card__icon">🌆</div>
+                        <h4>Horario de Tarde</h4>
+                        <p class="horario-time">17:00 - 21:00</p>
+                        <span class="horario-days">Lunes a Viernes</span>
+                    </div>
+                    <div class="horario-card horario-card--closed">
+                        <div class="horario-card__icon">📅</div>
+                        <h4>Fines de Semana</h4>
+                        <p class="horario-time">Cerrado</p>
+                        <span class="horario-days">Sábados y Domingos</span>
+                    </div>
+                </div>
+                <div class="calendario__calendar">
+                    <div class="calendar">
+                        <div class="calendar__header">
+                            <button class="calendar__nav" id="prevMonth">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M15 18l-6-6 6-6" />
+                                </svg>
+                            </button>
+                            <h3 class="calendar__title" id="calendarTitle">Enero 2026</h3>
+                            <button class="calendar__nav" id="nextMonth">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M9 18l6-6-6-6" />
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="calendar__days">
+                            <span>Lun</span>
+                            <span>Mar</span>
+                            <span>Mié</span>
+                            <span>Jue</span>
+                            <span>Vie</span>
+                            <span>Sáb</span>
+                            <span>Dom</span>
+                        </div>
+                        <div class="calendar__grid" id="calendarGrid">
+                            <!-- Days will be generated by JavaScript -->
+                        </div>
+                        <div class="calendar__legend">
+                            <div class="legend-item">
+                                <span class="legend-color legend-color--today"></span>
+                                <span>Hoy</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-color legend-color--holiday"></span>
+                                <span>Festivo</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-color legend-color--weekend"></span>
+                                <span>Fin de semana</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería Section -->
+    <section class="galeria section" id="galeria">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">Nuestra flota</span>
+                <h2 class="section__title">Vehículos <span class="highlight">modernos</span></h2>
+                <p class="section__description">Aprende con coches de última generación, seguros y fáciles de manejar
+                </p>
+            </div>
+            <div class="galeria__grid">
+                <article class="vehiculo-card" data-vehicle="seat-leon-rojo">
+                    <div class="vehiculo-card__image">
+                        <img src="images/seat-leon-rojo.webp" alt="Seat León FR Rojo" loading="lazy">
+                        <div class="vehiculo-card__overlay">
+                            <span class="vehiculo-card__zoom">🔍 Ver detalles</span>
+                        </div>
+                    </div>
+                    <div class="vehiculo-card__content">
+                        <h3 class="vehiculo-card__title">Seat León FR</h3>
+                        <span class="vehiculo-card__color">Rojo</span>
+                        <p class="vehiculo-card__features">Motor eficiente • Asistente de aparcamiento • Cámara trasera
+                        </p>
+                    </div>
+                </article>
+
+                <article class="vehiculo-card" data-vehicle="mazda2">
+                    <div class="vehiculo-card__image">
+                        <img src="images/mazda2.webp" alt="Mazda 2" loading="lazy">
+                        <div class="vehiculo-card__overlay">
+                            <span class="vehiculo-card__zoom">🔍 Ver detalles</span>
+                        </div>
+                    </div>
+                    <div class="vehiculo-card__content">
+                        <h3 class="vehiculo-card__title">Mazda 2</h3>
+                        <span class="vehiculo-card__color">Compacto</span>
+                        <p class="vehiculo-card__features">Ideal para principiantes • Fácil manejo • Consumo reducido
+                        </p>
+                    </div>
+                </article>
+
+                <article class="vehiculo-card" data-vehicle="seat-leon-azul">
+                    <div class="vehiculo-card__image">
+                        <img src="images/seat-leon-azul.webp" alt="Seat León Azul" loading="lazy">
+                        <div class="vehiculo-card__overlay">
+                            <span class="vehiculo-card__zoom">🔍 Ver detalles</span>
+                        </div>
+                    </div>
+                    <div class="vehiculo-card__content">
+                        <h3 class="vehiculo-card__title">Seat León</h3>
+                        <span class="vehiculo-card__color">Azul</span>
+                        <p class="vehiculo-card__features">Amplio interior • Sensores de parking • Control de crucero
+                        </p>
+                    </div>
+                </article>
+
+                <article class="vehiculo-card" data-vehicle="volkswagen-blanco">
+                    <div class="vehiculo-card__image">
+                        <img src="images/volkswagen-blanco.webp" alt="Volkswagen Blanco" loading="lazy">
+                        <div class="vehiculo-card__overlay">
+                            <span class="vehiculo-card__zoom">🔍 Ver detalles</span>
+                        </div>
+                    </div>
+                    <div class="vehiculo-card__content">
+                        <h3 class="vehiculo-card__title">Volkswagen</h3>
+                        <span class="vehiculo-card__color">Blanco</span>
+                        <p class="vehiculo-card__features">Máxima seguridad • Tecnología alemana • Confort premium</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Test Demo Section -->
+    <section class="test-demo section" id="test-demo">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">Prueba tu nivel</span>
+                <h2 class="section__title">Test <span class="highlight">Demo</span></h2>
+                <p class="section__description">¿Estás preparado para el examen teórico? ¡Compruébalo con estas
+                    preguntas de prueba!</p>
+            </div>
+            <div class="test-demo__container">
+                <div class="test-demo__progress">
+                    <div class="test-demo__progress-bar" id="testProgressBar"></div>
+                </div>
+                <div class="test-demo__counter">
+                    <span id="currentQuestion">1</span> / <span id="totalQuestions">5</span>
+                </div>
+                <div class="test-demo__question" id="testQuestion">
+                    <!-- Question will be loaded by JS -->
+                </div>
+                <div class="test-demo__options" id="testOptions">
+                    <!-- Options will be loaded by JS -->
+                </div>
+                <div class="test-demo__feedback" id="testFeedback"></div>
+                <div class="test-demo__actions">
+                    <button class="btn btn--secondary" id="testRestart" style="display: none;">
+                        🔄 Reiniciar Test
+                    </button>
+                    <button class="btn btn--primary" id="testNext" disabled>
+                        Siguiente pregunta
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="test-demo__result" id="testResult" style="display: none;">
+                    <div class="test-result__icon" id="resultIcon">🎉</div>
+                    <h3 id="resultTitle">¡Excelente!</h3>
+                    <p id="resultText">Has acertado 5 de 5 preguntas</p>
+                    <div class="test-result__score">
+                        <span class="score-number" id="scoreNumber">100%</span>
+                        <span class="score-label">de aciertos</span>
+                    </div>
+                    <a href="#contacto" class="btn btn--primary">
+                        ¡Quiero matricularme!
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios Section -->
+    <section class="testimonios section" id="testimonios">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">Testimonios</span>
+                <h2 class="section__title">Lo que dicen nuestros <span class="highlight">alumnos</span></h2>
+                <p class="section__description">Historias de éxito de quienes ya tienen su carnet</p>
+            </div>
+            <div class="testimonios__slider">
+                <div class="testimonios__track" id="testimoniosTrack">
+                    <article class="testimonio-card">
+                        <div class="testimonio-card__rating">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonio-card__text">
+                            "Aprobé a la primera gracias a Jesus. Las clases son muy amenas y
+                            te preparan perfectamente para el examen. ¡100% recomendado!"
+                        </p>
+                        <div class="testimonio-card__author">
+                            <div class="testimonio-card__avatar">ML</div>
+                            <div class="testimonio-card__info">
+                                <h4>María López</h4>
+                                <span>Carnet B - 2020</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonio-card">
+                        <div class="testimonio-card__rating">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonio-card__text">
+                            "Después de suspender en otra autoescuela, me cambié aquí y
+                            aprobé en solo 2 meses. El trato es increíble y muy profesional."
+                        </p>
+                        <div class="testimonio-card__author">
+                            <div class="testimonio-card__avatar">CR</div>
+                            <div class="testimonio-card__info">
+                                <h4>Carlos Ruiz</h4>
+                                <span>Carnet B - 2019</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonio-card">
+                        <div class="testimonio-card__rating">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonio-card__text">
+                            "Los horarios flexibles me permitieron compaginar el trabajo con
+                            las clases. Jesus tiene mucha paciencia y explica todo muy bien."
+                        </p>
+                        <div class="testimonio-card__author">
+                            <div class="testimonio-card__avatar">AG</div>
+                            <div class="testimonio-card__info">
+                                <h4>Ana García</h4>
+                                <span>Carnet B - 2025</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonio-card">
+                        <div class="testimonio-card__rating">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonio-card__text">
+                            "Tenía mucho miedo a conducir pero las clases son tan tranquilas
+                            que lo superé. Los coches son nuevos y muy fáciles de manejar."
+                        </p>
+                        <div class="testimonio-card__author">
+                            <div class="testimonio-card__avatar">PS</div>
+                            <div class="testimonio-card__info">
+                                <h4>Pablo Sánchez</h4>
+                                <span>Carnet B - 2025</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="testimonios__nav">
+                    <button class="testimonios__btn" id="prevTestimonio">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M15 18l-6-6 6-6" />
+                        </svg>
+                    </button>
+                    <div class="testimonios__dots" id="testimonioDots"></div>
+                    <button class="testimonios__btn" id="nextTestimonio">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M9 18l6-6-6-6" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section class="contacto section" id="contacto">
+        <div class="container">
+            <div class="contacto__wrapper">
+                <div class="contacto__info">
+                    <span class="section__tag">Contacto</span>
+                    <h2 class="section__title">¿Listo para <span class="highlight">empezar</span>?</h2>
+                    <p class="section__description">
+                        Contáctanos y te informaremos sin compromiso.
+                        ¡Tu carnet de conducir está más cerca de lo que piensas!
+                    </p>
+                    <div class="contacto__details">
+                        <div class="contacto__item">
+                            <div class="contacto__icon">📍</div>
+                            <div>
+                                <h4>Ubicación</h4>
+                                <p>Av. de la Pau, 17<br>46190 Riba-roja de Túria, Valencia</p>
+                            </div>
+                        </div>
+                        <div class="contacto__item">
+                            <div class="contacto__icon">📞</div>
+                            <div>
+                                <h4>Teléfono</h4>
+                                <p>+34 XXX XXX XXX</p>
+                            </div>
+                        </div>
+                        <div class="contacto__item">
+                            <div class="contacto__icon">✉️</div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@davidmoreno.es</p>
+                            </div>
+                        </div>
+                        <div class="contacto__item">
+                            <div class="contacto__icon">🕐</div>
+                            <div>
+                                <h4>Horario</h4>
+                                <p>L-V: 8:00-14:00 y 17:00-21:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contacto__form" id="contactForm">
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="+34 XXX XXX XXX">
+                    </div>
+                    <div class="form-group">
+                        <label for="servicio">Servicio de interés</label>
+                        <select id="servicio" name="servicio">
+                            <option value="">Selecciona una opción</option>
+                            <option value="carnet-b">Carnet de Coche (B)</option>
+                            <option value="teorico">Solo clases teóricas</option>
+                            <option value="practico">Solo clases prácticas</option>
+                            <option value="info">Información general</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="4"
+                            placeholder="¿En qué podemos ayudarte?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full">
+                        Enviar mensaje
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mapa Section -->
+    <section class="mapa section" id="mapa">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">Encuéntranos</span>
+                <h2 class="section__title">Nuestra <span class="highlight">ubicación</span></h2>
+                <p class="section__description">Estamos en el centro de Riba-roja de Túria, muy fácil de encontrar</p>
+            </div>
+            <div class="mapa__wrapper">
+                <div class="mapa__info">
+                    <div class="mapa__address">
+                        <h3>📍 Dirección</h3>
+                        <p><strong>Autoescuela D@vid Moreno</strong></p>
+                        <p>Av. de la Pau, 17</p>
+                        <p>46190 Riba-roja de Túria</p>
+                        <p>Valencia, España</p>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Autoescuela+David+Moreno+Avenida+de+la+Pau+17+Riba-roja+de+Turia"
+                        target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+                        Cómo llegar
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
+                        </svg>
+                    </a>
+                </div>
+                <div class="mapa__embed">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3079.8!2d-0.5681!3d39.5447!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd604f4e87c8f2ed%3A0x72d1e5a7b8c9f123!2sAv.%20de%20la%20Pau%2C%2017%2C%2046190%20Riba-roja%20de%20T%C3%BAria%2C%20Valencia!5e0!3m2!1ses!2ses!4v1706457600000!5m2!1ses!2ses"
+                        width="100%" height="400" style="border:0; border-radius: 16px;" allowfullscreen=""
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="#" class="footer__logo">
+                        <span class="logo-text">D<span class="at">@</span>vid Moreno</span>
+                        <span class="logo-sub">AUTOESCUELA</span>
+                    </a>
+                    <p>Tu autoescuela de confianza en Riba-roja de Túria. Formando conductores responsables desde hace
+                        más de 15 años.</p>
+                    <div class="footer__social">
+                        <a href="#" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="WhatsApp">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer__links">
+                    <h4>Enlaces rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#calendario">Horarios</a></li>
+                        <li><a href="#galeria">Vehículos</a></li>
+                        <li><a href="#testimonios">Opiniones</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#">Carnet B</a></li>
+                        <li><a href="#">Clases Teóricas</a></li>
+                        <li><a href="#">Clases Prácticas</a></li>
+                        <li><a href="#">Renovación de Carnet</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Aviso Legal</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 Autoescuela D@vid Moreno. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot" id="chatbot">
+        <button class="chatbot__toggle" id="chatbotToggle" aria-label="Abrir chat">
+            <svg class="chatbot__icon-open" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+            <svg class="chatbot__icon-close" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18" />
+                <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+            <span class="chatbot__badge">1</span>
+        </button>
+        <div class="chatbot__window" id="chatbotWindow">
+            <div class="chatbot__header">
+                <div class="chatbot__avatar">🚗</div>
+                <div class="chatbot__info">
+                    <h4>Asistente Virtual</h4>
+                    <span class="chatbot__status">
+                        <span class="status-dot"></span>
+                        En línea
+                    </span>
+                </div>
+                <button class="chatbot__close" id="chatbotClose">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18" />
+                        <line x1="6" y1="6" x2="18" y2="18" />
+                    </svg>
+                </button>
+            </div>
+            <div class="chatbot__messages" id="chatbotMessages">
+                <div class="chatbot__message chatbot__message--bot">
+                    <p>¡Hola! 👋 Soy el asistente virtual de Autoescuela D@vid Moreno. ¿En qué puedo ayudarte?</p>
+                </div>
+            </div>
+            <div class="chatbot__questions" id="chatbotQuestions">
+                <button class="chatbot__question" data-question="duracion">⏱️ ¿Cuánto tiempo se tarda?</button>
+                <button class="chatbot__question" data-question="horarios">🕐 ¿Cuáles son los horarios?</button>
+                <button class="chatbot__question" data-question="matricula">📝 ¿Cómo me matriculo?</button>
+                <button class="chatbot__question" data-question="documentos">📄 ¿Qué documentos necesito?</button>
+                <button class="chatbot__question" data-question="examen">🎯 ¿Cómo es el examen?</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Galería -->
+    <div class="modal" id="galeriaModal">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" id="modalClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18" />
+                    <line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+            </button>
+            <img src="" alt="" class="modal__image" id="modalImage">
+            <div class="modal__info" id="modalInfo">
+                <h3></h3>
+                <p></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
